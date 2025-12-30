@@ -1,0 +1,212 @@
+body {
+    background-color: darkslategray;
+    color: aliceblue;
+}
+html {
+    scroll-behavior: smooth;
+}
+section {
+    min-height: 100vh;
+}
+.header {
+    background-color: transparent;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 30px;
+    top: 0;
+    left: 0;
+    position: fixed;
+    width: 95%;
+}
+.hadi {
+    color: aliceblue;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+}
+.bar a {
+    color: aliceblue;
+    text-decoration: none;
+    justify-content: space-around;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 30px;
+    
+}
+.bar a:hover {
+    color: black;
+}
+#home {
+       background-color: darkslategray
+    padding-left: 40px;
+    padding-top: 100px;
+    width: 700px;
+}
+.go {
+    display: flex;
+    justify-content: space-between;
+      padding: 25px;
+    gap: 30px;
+}
+.pen {
+    width: 40px;
+    height: 40px;
+    padding: 15px;
+}
+.pen img {
+    width: 700px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 90px;
+}
+.he h1 {
+    text-align: center;
+    font-size: 40px;
+}
+.he h3 {
+    text-align: center;
+    font: weight: 100;
+    font-size: 30px;
+    color: white;
+
+}
+.he p {
+    font-size: 25px;
+    text-align: center;
+}
+.hee a {
+    color: black;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    margin-left: 60px;
+    margin-top: 60px;
+}
+#edu {
+    padding-top: 50px;
+    padding-left: 30px;
+    background-color: darkslategray;
+}
+.but {
+    display: flex;
+}
+.ten {
+    margin: 100px;
+    gap: 50px;
+    padding: 15px;
+    width: 200px;
+    height: 100px;
+
+}
+.ten img {
+    width: 700px;
+    height: 200px;
+    object-fit: contain;
+}
+.ben {
+    padding-top: 70px;
+}
+#skills {
+    padding: 100px;
+    text-align: center;
+}
+#skills h1 {
+    font-weight: bold;
+    font-size: 50px;
+}
+.skill-list  span {
+    gap: 30px;
+    margin: 30px;
+    border: 3px solid black;
+    font-size: 60px;
+    gap: 30px;
+    font-style: italic;
+}
+.fil .lap {
+    border: 5px solid white;
+    border-radius: 10%;
+    text-align: center;
+    width: 150px;
+    height: 100px;
+    background-color: lightblue;
+    color: brown;
+}
+.skills-content .nil {
+     font-size: 40px;
+    padding: 200px;
+    padding-top: 80px;
+}
+.nil .tip {
+     border: 5px solid white;
+     margin-top: 0;
+    border-radius: 10%;
+    text-align: center;
+    width: 150px;
+    height: 100px; 
+    background-color: lightblue;
+    color: brown;
+    
+}
+#con {
+    height: 100vh;
+    padding: 25px;
+    text-align: center;
+    background-color: darkslategray
+}
+.con h2 {
+    font-size: 40px;
+    color: aliceblue;
+    margin-bottom: 60px;
+}
+#con p {
+    font-size: 25px;
+}
+.contact-list {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 30px;
+margin-bottom: 50px;
+}
+.contact-item {
+    color:darkblue;
+    font-size: 22px;
+    text-decoration: none;
+    padding: 25px;
+    background-color: rgba(255,255,255, 0.1);
+    border-radius: 50px;
+    width: 80%;
+    transition: 0.3;
+
+}
+.contact-item:hover {
+    background-color: darkcyan;
+    color: white;
+    transform: translateY(-10PX);
+    box-shadow: 0 10px 20px rgba(0, 0,0, 0.3);
+}
+#pro {
+    padding: 50px;
+}
+.mess {
+    display: flex;
+    gap: 50px;
+}
+.mess img {
+    width: 600px;
+    height: 400px;
+    object-fit: contain;
+}
+.mess h2 {
+    text-align: center;
+    font-weight: 600;
+    padding-top: 30px;
+    font-size: 30px;
+
+}
+.mess p {
+    font-size: 20px;
+}
